@@ -1,16 +1,5 @@
 [component]
 name = "SigmaOS-audacity"
-tier = 2
-stability = "scaffold"
-language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
-upstream = []
-
-[contract]
-provides = ["component"]
-depends_on = []
-
-[maturity]
-status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+kind = "component"
+version = "0.1.0"
+description = "Audacity audio editor integration for SigmaOS"

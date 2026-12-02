@@ -1,16 +1,28 @@
 # SigmaOS-audacity
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS Audacity audio editor integration component.
 
-- **Category:** Multimedia
-- **Engine:** media_player
-- **Language:** Rust
+## Features
+
+- Audacity configuration management
+- Plugin path management
+- Preset management
 
 ## Build & Test
 
 ```sh
 cargo build
 cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
 
-Part of the SigmaOS multi-repository component ecosystem.
+## License
+
+GPL-3.0-or-later
+
+## See Also
+
+Related SigmaOS **Audio** repositories:
+
+- [SigmaOS-audio-tuner](../SigmaOS-audio-tuner/README.md) — Audio tuner
