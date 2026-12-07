@@ -7,6 +7,12 @@
 
 use std::path::PathBuf;
 
+fn home_dir() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("/tmp"))
+}
+
 /// Audacity configuration
 #[derive(Debug, Clone)]
 pub struct AudacityConfig {
@@ -18,7 +24,7 @@ impl Default for AudacityConfig {
     fn default() -> Self {
         Self {
             plugin_path: PathBuf::from("/usr/share/audacity/plugins"),
-            preset_path: PathBuf::from("~/.audacity/presets"),
+            preset_path: home_dir().join(".audacity/presets"),
         }
     }
 }
