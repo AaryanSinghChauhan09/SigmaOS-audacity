@@ -1,6 +1,6 @@
 ---
 name: sigmaos-audacity-maintenance
-description: Maintain SigmaOS-audacity (component): Audacity audio editor integration for SigmaOS
+description: "Maintain SigmaOS-audacity (component): Audacity audio editor integration for SigmaOS"
 ---
 
 # SigmaOS-audacity Maintenance & Parity Skill
