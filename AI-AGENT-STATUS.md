@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-audacity
 - **Description:** Audacity audio editor integration for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~265 LOC
+- **Implementation:** Rust — 2 source file(s), ~265 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
