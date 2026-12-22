@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "Audacity audio editor integration for SigmaOS"
 
+[contract]
+provides = ["sigmaos-audacity"]
+depends_on = []
+
 [maturity]
 status = "implemented"
