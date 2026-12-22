@@ -3,7 +3,7 @@ name = "SigmaOS-audacity"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigmaos_audacity component"
+description = "Audacity audio editor integration for SigmaOS"
 
 [lib]
 name = "sigmaos_audacity"
