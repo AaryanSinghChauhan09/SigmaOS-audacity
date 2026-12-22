@@ -1,28 +1,37 @@
 # SigmaOS-audacity
 
-SigmaOS Audacity audio editor integration component.
+> Audacity audio editor integration for SigmaOS
 
-## Features
+Integration layer for Audacity on SigmaOS: plugin/preset path management,
+launch/status helpers, and resource discovery for the audio editor.
 
-- Audacity configuration management
-- Plugin path management
-- Preset management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-audacity`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-audacity <launch|status|version|plugins|presets|exists|config> [name]
+sigmaos-audacity --help
+```
+
+Reports `plugin_path`, `preset_path`, and per-resource `found`/`missing`
+state for the configured Audacity install.
 
 ## See Also
 
-Related SigmaOS **Audio** repositories:
-
-- [SigmaOS-audio-tuner](https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner) — Audio tuner
+- [SigmaOS-ffmpeg](https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpeg)
+- [SigmaOS-audio](https://github.com/AaryanSinghChauhan09/SigmaOS-audio)
