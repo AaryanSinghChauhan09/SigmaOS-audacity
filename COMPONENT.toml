@@ -3,6 +3,7 @@ name = "SigmaOS-audacity"
 kind = "component"
 version = "0.1.0"
 description = "Audacity audio editor integration for SigmaOS"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["sigmaos-audacity"]
