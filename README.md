@@ -31,6 +31,11 @@ sigmaos-audacity --help
 Reports `plugin_path`, `preset_path`, and per-resource `found`/`missing`
 state for the configured Audacity install.
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-ffmpeg](https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpeg)
